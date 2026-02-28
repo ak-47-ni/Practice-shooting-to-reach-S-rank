@@ -1,0 +1,16 @@
+{
+  "name": "threejs-starter-offline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Three.js beginner starter project with offline-friendly scaffolding",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "start": "node scripts/dev-server.mjs",
+    "test": "node --test",
+    "check": "node --check src/main.js && node --check src/scenes/basicScene.js && node --check scripts/dev-server.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
